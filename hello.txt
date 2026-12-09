@@ -1,2 +1,6 @@
 hello
+HEAD
 this is a master branch edit
+this is a feature branch edit
+this is a feature branch edit
+feature-branch
